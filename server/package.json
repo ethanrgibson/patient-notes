@@ -1,0 +1,29 @@
+{
+  "name": "patient-notes-server",
+  "version": "1.0.0",
+  "description": "SMS Clinical Journaling Backend",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env --watch ./src/main.js",
+    "report": "node --env-file=.env ./src/jobs/ReportingJob.js",
+    "seed": "node --env-file=.env ./src/jobs/SeedData.js",
+    "swagger": "npx swagger-ui-watcher swagger.json"
+  },
+  "author": "PatientNotes",
+  "license": "ISC",
+  "dependencies": {
+    "@bcwdev/auth0provider": "1.1.13",
+    "cors": "2.8.5",
+    "express": "4.21.2",
+    "helmet": "8.0.0",
+    "mongoose": "8.11.0",
+    "socket.io": "4.8.1",
+    "twilio": "5.4.0",
+    "pdfkit": "0.15.2",
+    "nodemailer": "6.9.16"
+  },
+  "devDependencies": {
+    "eslint": "9.21.0"
+  }
+}
